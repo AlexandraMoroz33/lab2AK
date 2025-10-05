@@ -1,0 +1,4 @@
+/home/sasha/lab2/cmake-build/CMakeFiles/calc.dir
+/home/sasha/lab2/cmake-build/CMakeFiles/main.dir
+/home/sasha/lab2/cmake-build/CMakeFiles/edit_cache.dir
+/home/sasha/lab2/cmake-build/CMakeFiles/rebuild_cache.dir

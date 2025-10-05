@@ -1,0 +1,4 @@
+/home/sasha/lab2/ninja-build/CMakeFiles/calc.dir
+/home/sasha/lab2/ninja-build/CMakeFiles/main.dir
+/home/sasha/lab2/ninja-build/CMakeFiles/edit_cache.dir
+/home/sasha/lab2/ninja-build/CMakeFiles/rebuild_cache.dir
